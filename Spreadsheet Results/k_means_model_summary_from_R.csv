@@ -1,0 +1,2 @@
+selected_clusters,sample_size_for_silhouette,mean_sample_silhouette,random_seed,nstart,features_used,period_days
+2,2500,0.4753710405469003,42,50,"mag, phase_sin, phase_cos",333.26

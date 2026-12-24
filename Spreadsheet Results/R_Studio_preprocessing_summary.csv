@@ -1,0 +1,2 @@
+observations,first_observation_date,last_observation_date,first_julian_date,last_julian_date,minimum_magnitude,maximum_magnitude,mean_magnitude,median_magnitude,standard_deviation,number_of_observers
+8143,2016-01-02,2026-10-16,2457389.601,2461329.519,0.3,11.9,5.648509148962299,4.9,2.1725380615132397,298

@@ -1,0 +1,23 @@
+
+Call:
+lm(formula = mag ~ phase_sin + phase_cos + phase_sin2 + phase_cos2, 
+    data = train_features)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-3.9105 -0.4164  0.0467  0.4461  8.1655 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  6.87723    0.01415  485.92   <2e-16 ***
+phase_sin   -2.75345    0.02028 -135.79   <2e-16 ***
+phase_cos    0.88541    0.01954   45.31   <2e-16 ***
+phase_sin2  -0.59569    0.01788  -33.31   <2e-16 ***
+phase_cos2   0.72301    0.01753   41.25   <2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.8826 on 6509 degrees of freedom
+Multiple R-squared:  0.8237,	Adjusted R-squared:  0.8236 
+F-statistic:  7605 on 4 and 6509 DF,  p-value: < 2.2e-16
+

@@ -1,0 +1,19 @@
+
+Call:
+lm(formula = mag ~ jd_years, data = train_features)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-3.2196 -1.7295 -0.6897  1.8171  6.3186 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  5.65464    0.05300 106.687  < 2e-16 ***
+jd_years    -0.06177    0.01304  -4.738  2.2e-06 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 2.098 on 6512 degrees of freedom
+Multiple R-squared:  0.003436,	Adjusted R-squared:  0.003283 
+F-statistic: 22.45 on 1 and 6512 DF,  p-value: 2.202e-06
+
